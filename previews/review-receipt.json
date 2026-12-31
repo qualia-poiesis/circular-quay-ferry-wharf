@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 387264,
-    "path": "\\\\?\\C:\\github\\poiesis\\circular-quay-ferry-wharf\\dist\\circular-quay-ferry-wharf.10d",
+    "path": "\\/?/<workspace>/poiesis/circular-quay-ferry-wharf/dist/circular-quay-ferry-wharf.10d",
     "sha256": "b9e8054d9de0741f1a6afc19ca4a850fc10f5c2618a3efae224efdceed0bf689"
   },
   "textures": {
