@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      68.27999877929688,
-      183.75
+      187.40870666503906,
+      72.41124725341797,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -3.7512500286102295,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 739.677490234375,
+    "camera_distance": 755.6595458984375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      34.13999938964844,
+      34.32999801635742,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 739.677490234375,
+    "requested_camera_distance": 755.6595458984375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 23184,
-    "vertex_count": 11828,
+    "triangle_count": 76224,
+    "vertex_count": 38348,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 387264,
-    "path": "\\/?/<workspace>/poiesis/circular-quay-ferry-wharf/dist/circular-quay-ferry-wharf.10d",
-    "sha256": "b9e8054d9de0741f1a6afc19ca4a850fc10f5c2618a3efae224efdceed0bf689"
+    "bytes": 1090048,
+    "path": "\\\\?\\C:\\github\\poiesis\\circular-quay-ferry-wharf\\dist\\circular-quay-ferry-wharf.10d",
+    "sha256": "aa902d32edd300f9d4148ec4fb69345845bb6a09593ab7269bcb9d45cee3ce69"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/circular-quay-ferry-wharf.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\circular-quay-ferry-wharf\\dist\\circular-quay-ferry-wharf.hmc",
+    "hmc_sha256": "a40b1393bc44f32374f0c14a342a1abf9f61cae1255790a6cb5721cc5502a1bb",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 234235,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 684597,
+      "camera_distance_applied": 755.6595458984375,
+      "camera_distance_requested": 755.6595458984375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.32999801635742,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "d2cbe3fbcc2db03535e633d036a8764b4de50c8e8d2eccdd5c08de2bc6a36140",
-      "width": 2048
+      "height": 768,
+      "sha256": "06af9c0a0078d5600096afcb12bb3d123bd9e9897bb7ad7ac38f1e3d670ba624",
+      "width": 768
     },
     {
-      "bytes": 160060,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 676645,
+      "camera_distance_applied": 755.6595458984375,
+      "camera_distance_requested": 755.6595458984375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.32999801635742,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "87c46b63475feb361f3945b590a82141ab515bc18a30bd3d35d81fc65d3aec96",
-      "width": 2048
+      "height": 768,
+      "sha256": "aa3b63d0cf87ea90b8d26c967a5e10d8376ee9eb0ffd5521d4362bca4ab9dbf2",
+      "width": 768
     },
     {
-      "bytes": 165348,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 676767,
+      "camera_distance_applied": 755.6595458984375,
+      "camera_distance_requested": 755.6595458984375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.32999801635742,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "968d508205b66a32722b512d31bb0f02508e862cffd86e12f5e56eecbe019a8c",
-      "width": 2048
+      "height": 768,
+      "sha256": "ad3efa61370ac9ffd76b560090b98fe90c48d74b5df13b53d16babfbdac0009f",
+      "width": 768
     }
   ]
 }
