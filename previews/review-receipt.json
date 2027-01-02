@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1090048,
-    "path": "\\\\?\\C:\\github\\poiesis\\circular-quay-ferry-wharf\\dist\\circular-quay-ferry-wharf.10d",
+    "path": "circular-quay-ferry-wharf/dist/circular-quay-ferry-wharf.10d",
     "sha256": "aa902d32edd300f9d4148ec4fb69345845bb6a09593ab7269bcb9d45cee3ce69"
   },
   "textures": {
     "asset_key": "outputs/circular-quay-ferry-wharf.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\circular-quay-ferry-wharf\\dist\\circular-quay-ferry-wharf.hmc",
+    "hmc_path": "circular-quay-ferry-wharf/dist/circular-quay-ferry-wharf.hmc",
     "hmc_sha256": "a40b1393bc44f32374f0c14a342a1abf9f61cae1255790a6cb5721cc5502a1bb",
     "requested": 0,
     "resident": 0
